@@ -1,10 +1,23 @@
 ---
 name: vibe-coding-workflow
-description: Turn vague product ideas into a documented, testable AI coding plan. Use when the user wants to build a new app, website, tool, plugin, automation, or small SaaS from 0 to 1 with Cursor, Claude Code, Codex, GitHub Copilot, or similar AI coding agents; when they want to turn an idea into MATERIALS, IDEA, RESEARCH, PRD, TECH-DESIGN, UI-DESIGN, PLAN, FEEDBACK, or AGENTS files; when they ask for "plan first, code later", MVP scoping, task decomposition, validation loops, safer Vibe Coding, or feedback-driven iteration instead of jumping straight into code.
+description: >-
+  Planning-first workflow for AI coding projects. Trigger whenever the user is
+  starting a new app, website, tool, plugin, automation, AI agent, workflow,
+  or small SaaS; wants to go from idea to MVP or from 0 to 1 with Cursor,
+  Claude Code, Codex, GitHub Copilot, Windsurf, Cline, Roo, or similar AI
+  coding agents; asks for PRD, MVP scope, technical design, UI design,
+  AGENTS.md, task breakdown, acceptance criteria, repo structure, build/test
+  workflow, documentation system, feedback loop, or safer Vibe Coding; or says
+  things like "先别写代码", "先帮我规划", "把想法整理成文档", "拆任务",
+  "做个完整工作流", "写 PRD", "给我一个 AI coding workflow", "从 0 到 1",
+  "做 MVP", or "一步一步实现". Prefer triggering even when the user does
+  not explicitly mention "workflow" but the real need is scope clarification,
+  planning, validation, or disciplined iterative building before or during
+  coding.
 license: MIT
 metadata:
   author: 12222a
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Vibe Coding Workflow

@@ -2,6 +2,8 @@
 
 An agent skill that turns vague product ideas into a documented, testable, AI-assisted delivery workflow.
 
+ä¸­æ–‡è¯´æ˜è§ [README.zh-CN.md](README.zh-CN.md).
+
 This repository packages one skill:
 
 - `vibe-coding-workflow`: a planning-first workflow for building apps, sites, tools, plugins, and small SaaS products with AI coding agents.
@@ -43,13 +45,24 @@ Manual install for local agents:
 1. Copy `skills/vibe-coding-workflow` into your agent skills directory.
 2. For VS Code Copilot-style local skills, place it under `.agents/skills/`.
 
+## Usage Examples
+
+- "Do not write code yet. Turn this idea into MATERIALS.md, IDEA.md, and RESEARCH.md first."
+- "Help me define the MVP, non-goals, and acceptance criteria before we build anything."
+- "Based on this idea, generate PRD.md, TECH-DESIGN.md, UI-DESIGN.md, and PLAN.md."
+- "I want a plan-first workflow for building this app with Codex or Copilot."
+- "Execute only task T3 from PLAN.md, validate it, and update docs if implementation diverges."
+- "Review this change against the PRD and technical design, and call out missing tests or risks."
+
 ## Example Triggers
 
-- "°ïÎÒ°ÑÕâ¸öÏë·¨²ğ³É PRD¡¢¼¼Êõ·½°¸ºÍ¼Æ»®"
-- "ÎÒÏëÓÃ Cursor / Copilot / Codex ´Ó 0 µ½ 1 ×ö¸ö MVP"
-- "ÏÈ±ğĞ´´úÂë£¬ÏÈ°ÑĞèÇó¡¢±ß½çºÍÑéÊÕ±ê×¼¶¨ÏÂÀ´"
-- "°ïÎÒ½¨Á¢Ò»Ì× plan first, code later µÄ AI coding workflow"
-- "Çë°´ÈÎÎñÖğ¸öÊµÏÖ£¬²¢°Ñ²âÊÔºÍÎÄµµÍ¬²½ºÃ"
+- "å¸®æˆ‘æŠŠè¿™ä¸ªæƒ³æ³•æ‹†æˆ PRDã€æŠ€æœ¯æ–¹æ¡ˆå’Œè®¡åˆ’"
+- "æˆ‘æƒ³ç”¨ Cursor / Copilot / Codex ä» 0 åˆ° 1 åšä¸ª MVP"
+- "å…ˆåˆ«å†™ä»£ç ï¼Œå…ˆæŠŠéœ€æ±‚ã€è¾¹ç•Œå’ŒéªŒæ”¶æ ‡å‡†å®šä¸‹æ¥"
+- "å¸®æˆ‘å»ºç«‹ä¸€å¥— plan first, code later çš„ AI coding workflow"
+- "è¯·æŒ‰ä»»åŠ¡é€ä¸ªå®ç°ï¼Œå¹¶æŠŠæµ‹è¯•å’Œæ–‡æ¡£åŒæ­¥å¥½"
+- "æŠŠè¿™ä¸ªé¡¹ç›®æ•´ç†æˆ MATERIALSã€IDEAã€RESEARCHã€PRD å’Œ PLAN"
+- "åˆ«ç›´æ¥å¼€å†™ï¼Œå…ˆæŠŠ MVP èŒƒå›´ã€æŠ€æœ¯è·¯çº¿å’Œ UI æ–¹æ¡ˆå®šä¸‹æ¥"
 
 ## License
 
